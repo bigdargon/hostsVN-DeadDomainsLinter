@@ -52,6 +52,7 @@ torrentz.adclixx.net
 yahoo.adclixx.net
 yasni.adclixx.net
 zoover.adclixx.net
+beacon.statful.com
 all.dspmulti.com
 dspmulti.com
 aj1090.online
@@ -232,10 +233,12 @@ pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
 ads.livetv623.me
 ads.livetv633.me
+ads.livetv637.me
 ads.livetv640.me
 ads.livetv671.me
 ads.livetv683.me
 ads.livetv697.me
+ads.livetv790.me
 aj2556.bid
 aj2557.bid
 aj2566.bid
@@ -267,6 +270,7 @@ wakeup.klick.vn
 wakeup247.klick.vn
 www.klick.vn
 matomo.hicity.vn
+mautic.chetaomaysaigon.vn
 mautic.haproinfo.vn
 mautic.hicity.vn
 adscare.myad.vn
@@ -286,6 +290,8 @@ platform.jeoway.com
 www.jeoway.com
 wiinvent.com.vn
 embed.wiinvent.com.vn
+ff.imacdn.com
+sponsor.imacdn.com
 fly-ads.net
 tags.fly-ads.net
 cdn.wataads.com
@@ -385,7 +391,6 @@ antxmmerxmdhu.com
 apfxpuatkla.com
 appealtime.com
 appeaserepose.com
-appservestar.com
 apzptquixoyr.com
 aqauikfd.com
 arhribadjqp.com
@@ -407,6 +412,7 @@ azzadgasf.in
 b0oie4xjeb4ite.com
 bahmemohod.com
 baithoph.net
+banners.dine.com
 barapolaran.shop
 basepush.com
 batomqsmoocc.com
@@ -712,6 +718,7 @@ mgyccfrshz.com
 miserablenobody.com
 mixedreading.com
 mizckufx.com
+mkejunomqar.com
 mkkvprwskq.com
 mobzeg.com
 moonoafy.net
@@ -889,6 +896,7 @@ recoverystabilizevarmint.com
 redri.net
 regulationprivilegescan.top
 reluctancefleck.com
+remox.com
 renderstreamshuttleanalytics.net
 resalag.com
 reticencevaliddecoction.com
@@ -1008,6 +1016,7 @@ uapafuxwnusear.com
 ueikno.com
 ugroocuw.net
 ugtflnqn.com
+ulmoyc.com
 unheadedsouptotal.com
 unkempt-hand.com
 unsungpolicy.com
@@ -1124,5 +1133,4 @@ d19ptbnuzhibkh.cloudfront.net
 fathomseo.com
 guihua-china.com
 ping.kitidi.com
-pymx5.com
 sdk.conscent.in
