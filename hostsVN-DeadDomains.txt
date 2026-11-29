@@ -9,7 +9,6 @@ admax.nexage.com
 ads.nexage.com
 bos.ads.nexage.com
 hb.nexage.com
-nexage.com
 pinger.ads.nexage.com
 reports.nexage.com
 sjc.ads0.nexage.com
@@ -231,7 +230,6 @@ cryptox-ads.io
 mat.cryptox-ads.io
 pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
-ads.livetv623.me
 ads.livetv633.me
 ads.livetv637.me
 ads.livetv640.me
@@ -290,8 +288,6 @@ platform.jeoway.com
 www.jeoway.com
 wiinvent.com.vn
 embed.wiinvent.com.vn
-ff.imacdn.com
-sponsor.imacdn.com
 fly-ads.net
 tags.fly-ads.net
 cdn.wataads.com
@@ -311,7 +307,6 @@ log.tapchimattran.vn
 report.mediahub.vn
 report2.mediahub.vn
 thongke.opencps.vn
-tracker.anime47.com
 b8zk2cl6bjs92j7ah8k2kzi92jf8ck9vj7v0z5bv2v3cj2azlp0c8z5vb7dt.me
 ch6p2aj2gh8zy5cm0px9ow7aj3tmzhtk6lzx2ch9xj7gx2jq1cj8v4jklz6b.me
 h6o2z0pwx5ja7dwxn0wx4fhv7mp0qoladm8vj6do4h1c6gja8evrn6g5fixk.me
@@ -343,7 +338,6 @@ abpziztci.in
 abruptroad.com
 abvfupqkyaj.in
 acsshufxnu.com
-aczopdxfy.com
 adgardener.com
 adigi.icu
 admarket.network
@@ -391,6 +385,7 @@ antxmmerxmdhu.com
 apfxpuatkla.com
 appealtime.com
 appeaserepose.com
+appservestar.com
 apzptquixoyr.com
 aqauikfd.com
 arhribadjqp.com
@@ -458,7 +453,6 @@ cb.snoozyhayride.com
 cben1.net
 cdn.adimo.co
 cdn.easyads28.mobi
-cdn.uponelectabuzzor.club
 cdrvrs.com
 ceksevairs.com
 centalkochab.com
@@ -490,7 +484,6 @@ csyxnkhvueuh.com
 culbhiaxntuh.in
 culmedpasses.cam
 cutescale.online
-d3j8pfor58pj90.cloudfront.net
 d3jqverr.pro
 dalyio.com
 dalymix.com
@@ -627,7 +620,6 @@ industries78.net
 infamousfine.com
 infinity13.com
 inspirationstarednope.com
-intendedeasiestlost.com
 intrudefatherinlaw.com
 ionigravida.com
 isolatedfrom82.com
@@ -896,7 +888,6 @@ recoverystabilizevarmint.com
 redri.net
 regulationprivilegescan.top
 reluctancefleck.com
-remox.com
 renderstreamshuttleanalytics.net
 resalag.com
 reticencevaliddecoction.com
@@ -1019,7 +1010,6 @@ ugtflnqn.com
 ulmoyc.com
 unheadedsouptotal.com
 unkempt-hand.com
-unsungpolicy.com
 untidyquestion.com
 unugilpcyxoep.com
 urrfkabrkhxjat.com
@@ -1037,7 +1027,6 @@ viamariller.com
 viiadr.com
 vivvuvkra.com
 vkeadqoff.com
-vmmpxl.com
 vmweb.net
 vr.ringentkenlore.com
 vsgdodqfjpdws.space
@@ -1120,7 +1109,6 @@ zireemilsoude.net
 zjdpabwmeb.com
 zkyrzoqc.com
 zogfwunf.com
-ztumuvofzbfe.com
 zucoagorsout.com
 zuieggzsdlo.com
 zumdivdwug.com
@@ -1133,4 +1121,5 @@ d19ptbnuzhibkh.cloudfront.net
 fathomseo.com
 guihua-china.com
 ping.kitidi.com
+pymx5.com
 sdk.conscent.in
