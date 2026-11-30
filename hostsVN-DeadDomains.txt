@@ -9,6 +9,7 @@ admax.nexage.com
 ads.nexage.com
 bos.ads.nexage.com
 hb.nexage.com
+nexage.com
 pinger.ads.nexage.com
 reports.nexage.com
 sjc.ads0.nexage.com
@@ -106,6 +107,9 @@ fadsimz.com
 fadskiz.com
 gadskis.com
 madsecz.com
+advinci.net
+count.advinci.net
+www.advinci.net
 a.optimizesrv.com
 ads.optimizesrv.com
 optimizesrv.com
@@ -198,10 +202,14 @@ www.truepush.com
 b91vip.com
 image.b91vip.com
 www.b91vip.com
+int.akisinn.me
+tok.akisinn.me
 ak.hetaruvg.com
 hetaruvg.com
 hetahien.com
 ak.hetahien.com
+ad-track.adiiix.com
+ads.adiiix.com
 media.evolv.ai
 participants.evolv.ai
 adserve.work
@@ -230,9 +238,7 @@ cryptox-ads.io
 mat.cryptox-ads.io
 pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
-ads.livetv633.me
 ads.livetv637.me
-ads.livetv640.me
 ads.livetv671.me
 ads.livetv683.me
 ads.livetv697.me
@@ -267,9 +273,14 @@ text1.klick.vn
 wakeup.klick.vn
 wakeup247.klick.vn
 www.klick.vn
+ads.kabbmedia.com
+delivery.kabbmedia.com
+images.kabbmedia.com
+kabbmedia.com
+k8s2.testcentre.vn
+testcentre.vn
 matomo.hicity.vn
 mautic.chetaomaysaigon.vn
-mautic.haproinfo.vn
 mautic.hicity.vn
 adscare.myad.vn
 cdn.myad.vn
@@ -283,6 +294,7 @@ native-ad.net
 tags.native-ad.net
 vena.native-ad.net
 analytics.jeoway.com
+app2.jeoway.net
 jeoway.com
 platform.jeoway.com
 www.jeoway.com
@@ -294,19 +306,21 @@ cdn.wataads.com
 wataads.com
 service.adlinknetwork.vn
 syndication.adlinknetwork.vn
+ads.cungcau.vn
 ads.homedy.net
 adv.autosurf.vn
 adx.hoanggia.net.vn
-qc.mhsolution.vn
 sbbanner.com
 trenddigital.vn
 tvc.biphim.club
 www.sbbanner.com
 analytics.moneycat.vn
+log.smoney.vn
 log.tapchimattran.vn
 report.mediahub.vn
 report2.mediahub.vn
 thongke.opencps.vn
+tracker.anime47.com
 b8zk2cl6bjs92j7ah8k2kzi92jf8ck9vj7v0z5bv2v3cj2azlp0c8z5vb7dt.me
 ch6p2aj2gh8zy5cm0px9ow7aj3tmzhtk6lzx2ch9xj7gx2jq1cj8v4jklz6b.me
 h6o2z0pwx5ja7dwxn0wx4fhv7mp0qoladm8vj6do4h1c6gja8evrn6g5fixk.me
@@ -338,6 +352,7 @@ abpziztci.in
 abruptroad.com
 abvfupqkyaj.in
 acsshufxnu.com
+aczopdxfy.com
 adgardener.com
 adigi.icu
 admarket.network
@@ -347,6 +362,7 @@ ads.fortunecity.com
 ads.kitidi.com
 ads.nobid.com
 ads.rpgdot.com
+ads.starzd.com
 ads.themovienation.com
 ads.vnd89.com
 ads.wedodemos.com
@@ -429,6 +445,7 @@ boldchat.com
 bondleapedoasis.com
 boobausauhipsa.net
 boustahe.com
+bouzechoby.net
 bpaqzithab.com
 bpipihwhumif.com
 bqrjotqnqh.com
@@ -453,6 +470,7 @@ cb.snoozyhayride.com
 cben1.net
 cdn.adimo.co
 cdn.easyads28.mobi
+cdn.uponelectabuzzor.club
 cdrvrs.com
 ceksevairs.com
 centalkochab.com
@@ -526,6 +544,7 @@ eghnybyvn.com
 ejnhhchykjfyyle.com
 elderlybean.com
 elmnxeembokgd.space
+eltontry.com
 engine.espace.netavenir.com
 enterprises550.net
 epomapps.com
@@ -610,12 +629,15 @@ hwoqshyx.com
 hwuhkabi.in
 hxgqqxopf.com
 hyoswaxrtfvq.com
+ichachoakiglop.com
+identicalprofile.com
 ie.purauwede.qpon
 ieyipznx.art
 ih.charvetseedful.shop
 ihhqwaurke.com
 im.bailbezetta.cfd
 immizdgmacjvi.space
+impressionz.co.uk
 industries78.net
 infamousfine.com
 infinity13.com
@@ -689,6 +711,7 @@ lufdzaqcoadm.com
 luxope.com
 lvesfrucnt.com
 m.hue2b.com
+made2you.com
 mafrarc3e9h.com
 magetrigla.com
 makafdsugxco.com
@@ -828,6 +851,7 @@ popunder.ru
 popuserapparatus.com
 poshhateful.com
 potsaglu.net
+pq8ithtdw.com
 prayexplodesyndrome.com
 prinksoncotic.com
 pro-ads.club
@@ -883,7 +907,6 @@ rankingchart.de
 rbergego.com
 rcyopmpfef.in
 rdipmrbwgvk.com
-reconditerake.com
 recoverystabilizevarmint.com
 redri.net
 regulationprivilegescan.top
@@ -1010,6 +1033,7 @@ ugtflnqn.com
 ulmoyc.com
 unheadedsouptotal.com
 unkempt-hand.com
+unsungpolicy.com
 untidyquestion.com
 unugilpcyxoep.com
 urrfkabrkhxjat.com
