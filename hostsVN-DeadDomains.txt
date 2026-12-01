@@ -34,7 +34,6 @@ ox-d.adnetasia.com
 serve.adnetasia.com
 torrentz.adnetasia.com
 yahoo.adnetasia.com
-yasni.adnetasia.com
 zoover.adnetasia.com
 bannertrack.net
 crunchyroll.bannertrack.net
@@ -49,10 +48,8 @@ crunchyroll.adclixx.net
 ox-d.adclixx.net
 serve.adclixx.net
 torrentz.adclixx.net
-yahoo.adclixx.net
 yasni.adclixx.net
 zoover.adclixx.net
-beacon.statful.com
 all.dspmulti.com
 dspmulti.com
 aj1090.online
@@ -204,6 +201,8 @@ image.b91vip.com
 www.b91vip.com
 int.akisinn.me
 tok.akisinn.me
+int.vlancaa.site
+tok.vlancaa.site
 ak.hetaruvg.com
 hetaruvg.com
 hetahien.com
@@ -212,6 +211,7 @@ ad-track.adiiix.com
 ads.adiiix.com
 media.evolv.ai
 participants.evolv.ai
+jg.wensixuetang.com
 adserve.work
 cdn.adserve.work
 www.adserve.work
@@ -227,6 +227,7 @@ ads-trk.vidible.tv
 trk.vidible.tv
 clickcdn.co
 us.clickcdn.co
+hummingbird.mavencoalition.io
 fp-cdn.azureedge.net
 g2insights-cdn.azureedge.net
 loader-cdn.azureedge.net
@@ -238,10 +239,24 @@ cryptox-ads.io
 mat.cryptox-ads.io
 pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
+statsperformdev.com
+dynamicads.statsperformdev.com
+smart-ads.statsperformdev.com
+ads.livetv632.me
 ads.livetv637.me
+ads.livetv655.me
+ads.livetv658.me
+ads.livetv664.me
 ads.livetv671.me
+ads.livetv681.me
 ads.livetv683.me
+ads.livetv686.me
+ads.livetv687.me
+ads.livetv691.me
 ads.livetv697.me
+ads.livetv701.me
+ads.livetv703.me
+ads.livetv782.me
 ads.livetv790.me
 aj2556.bid
 aj2557.bid
@@ -273,12 +288,6 @@ text1.klick.vn
 wakeup.klick.vn
 wakeup247.klick.vn
 www.klick.vn
-ads.kabbmedia.com
-delivery.kabbmedia.com
-images.kabbmedia.com
-kabbmedia.com
-k8s2.testcentre.vn
-testcentre.vn
 matomo.hicity.vn
 mautic.chetaomaysaigon.vn
 mautic.hicity.vn
@@ -286,6 +295,9 @@ adscare.myad.vn
 cdn.myad.vn
 dmp.myad.vn
 www.myad.vn
+customers.fptad.com
+img.customers.fptad.com
+static.customers.fptad.com
 ad.native-ad.net
 beauty.native-ad.net
 code.native-ad.net
@@ -294,7 +306,6 @@ native-ad.net
 tags.native-ad.net
 vena.native-ad.net
 analytics.jeoway.com
-app2.jeoway.net
 jeoway.com
 platform.jeoway.com
 www.jeoway.com
@@ -317,9 +328,6 @@ www.sbbanner.com
 analytics.moneycat.vn
 log.smoney.vn
 log.tapchimattran.vn
-report.mediahub.vn
-report2.mediahub.vn
-thongke.opencps.vn
 tracker.anime47.com
 b8zk2cl6bjs92j7ah8k2kzi92jf8ck9vj7v0z5bv2v3cj2azlp0c8z5vb7dt.me
 ch6p2aj2gh8zy5cm0px9ow7aj3tmzhtk6lzx2ch9xj7gx2jq1cj8v4jklz6b.me
@@ -373,6 +381,7 @@ aerodynomach.com
 afcnuchxgo.com
 aff2.childish2x2.fun
 affcpatrk.com
+affiliates.devilfishpartners.com
 afrjhanwosa.com
 afrxixlnj.com
 afzotfwramzy.in
@@ -423,7 +432,6 @@ azzadgasf.in
 b0oie4xjeb4ite.com
 bahmemohod.com
 baithoph.net
-banners.dine.com
 barapolaran.shop
 basepush.com
 batomqsmoocc.com
@@ -470,7 +478,6 @@ cb.snoozyhayride.com
 cben1.net
 cdn.adimo.co
 cdn.easyads28.mobi
-cdn.uponelectabuzzor.club
 cdrvrs.com
 ceksevairs.com
 centalkochab.com
@@ -509,7 +516,6 @@ dalysh.com
 dalysv.com
 datatoreplicas.com
 db.peshitomohr.qpon
-dbancamd.com
 dbxexsnxxzwwo.com
 ddyejopzyjxxzf.com
 deckdistant.com
@@ -590,7 +596,6 @@ ga.looserokaying.shop
 gadmagckfy.com
 gemmykaraoke.com
 geoqvcybdtn.com
-get-here-click.xyz
 ggz48pxys.com
 ghudhopaxoks.in
 gi.bagwashhabeas.qpon
@@ -664,7 +669,6 @@ jkykczdwuchq.com
 joopaish.com
 joudauhee.com
 jpcrtqakzrlqy.space
-jpwrashuzfstxc.com
 jqvhnbxtwze.com
 jqyryzrbuqpfp.space
 jrmkpvntxat.com
@@ -694,6 +698,7 @@ lactolwant.com
 lavnkios.in
 ldjsypolwypxy.space
 lduohrmhrme.com
+leafy-feel.com
 leglikedescantwonder.com
 lfalfehuq.com
 lfeorrzkua.com
@@ -703,6 +708,7 @@ lingamretene.com
 lispaircraftcraziness.com
 literalcorpulent.com
 littlecutecats.com
+lizzworld.site
 lmajm.lbylqerzmzlzq.top
 loazuptaice.net
 lpuodgmca.com
@@ -821,7 +827,6 @@ outoctillerytor.com
 outsliggooa.com
 ovmhwiccikr.com
 owbltnxzgxq.com
-oxen.hillcountrytexas.com
 ozmahtadn.com
 ozqoztrkoaj.com
 palaroleg.guru
@@ -881,7 +886,6 @@ pyicbcxvs.com
 pzaovfjaja.in
 pzpvweoxjm.com
 qa-ads.nobid.com
-qa.shboshbok.com
 qahntenkyf.com
 qayuwjcpfxusg.website
 qcinouznrsvnqa.com
@@ -907,8 +911,10 @@ rankingchart.de
 rbergego.com
 rcyopmpfef.in
 rdipmrbwgvk.com
+reconditerake.com
 recoverystabilizevarmint.com
 redri.net
+reedsalmonritual.com
 regulationprivilegescan.top
 reluctancefleck.com
 renderstreamshuttleanalytics.net
@@ -1067,7 +1073,6 @@ waufooke.com
 waymarkgentiin.com
 wd.macherabemaim.shop
 wdlyhnddxm.com
-wdqhdqtlxu.com
 websponsors.com
 wedgierbirsit.com
 welcomingaccompanyeffort.com
@@ -1089,7 +1094,6 @@ wr.amigojimbang.com
 wrothenitent.cyou
 wucdrynukof.in
 www.admarket.network
-www.gamee.forum
 www.phoossax.net
 www.pro-ads.club
 www.propu.sh
@@ -1140,6 +1144,7 @@ zunsoach.com
 zwecnsakdbr.com
 zxgkuhqwwtcvc.website
 zyuwjxerthht.com
+a.master98.com
 bjdxhs.com
 d19ptbnuzhibkh.cloudfront.net
 fathomseo.com
@@ -1147,3 +1152,4 @@ guihua-china.com
 ping.kitidi.com
 pymx5.com
 sdk.conscent.in
+tracker.toolpg.com
