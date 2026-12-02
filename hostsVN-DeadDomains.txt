@@ -34,6 +34,7 @@ ox-d.adnetasia.com
 serve.adnetasia.com
 torrentz.adnetasia.com
 yahoo.adnetasia.com
+yasni.adnetasia.com
 zoover.adnetasia.com
 bannertrack.net
 crunchyroll.bannertrack.net
@@ -48,6 +49,7 @@ crunchyroll.adclixx.net
 ox-d.adclixx.net
 serve.adclixx.net
 torrentz.adclixx.net
+yahoo.adclixx.net
 yasni.adclixx.net
 zoover.adclixx.net
 all.dspmulti.com
@@ -106,7 +108,6 @@ gadskis.com
 madsecz.com
 advinci.net
 count.advinci.net
-www.advinci.net
 a.optimizesrv.com
 ads.optimizesrv.com
 optimizesrv.com
@@ -211,7 +212,6 @@ ad-track.adiiix.com
 ads.adiiix.com
 media.evolv.ai
 participants.evolv.ai
-jg.wensixuetang.com
 adserve.work
 cdn.adserve.work
 www.adserve.work
@@ -227,6 +227,8 @@ ads-trk.vidible.tv
 trk.vidible.tv
 clickcdn.co
 us.clickcdn.co
+delivery.taroads.com
+taroads.com
 hummingbird.mavencoalition.io
 fp-cdn.azureedge.net
 g2insights-cdn.azureedge.net
@@ -239,9 +241,7 @@ cryptox-ads.io
 mat.cryptox-ads.io
 pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
-statsperformdev.com
-dynamicads.statsperformdev.com
-smart-ads.statsperformdev.com
+ads.livetv630.me
 ads.livetv632.me
 ads.livetv637.me
 ads.livetv655.me
@@ -271,6 +271,8 @@ aj3007.bid
 aj3017.bid
 cdn77.ssindserving.com
 ssindserving.com
+ss15.litvp.com
+ss29.litvp.com
 ankdoier.com
 click.eu.ankdoier.com
 tracking.eu.ankdoier.com
@@ -280,9 +282,7 @@ i.finallygotthexds.site
 novaonads.com
 www.novaonads.com
 adv.klick.vn
-demo.klick.vn
 euro.klick.vn
-klick.vn
 qc.klick.vn
 text1.klick.vn
 wakeup.klick.vn
@@ -295,9 +295,6 @@ adscare.myad.vn
 cdn.myad.vn
 dmp.myad.vn
 www.myad.vn
-customers.fptad.com
-img.customers.fptad.com
-static.customers.fptad.com
 ad.native-ad.net
 beauty.native-ad.net
 code.native-ad.net
@@ -370,7 +367,6 @@ ads.fortunecity.com
 ads.kitidi.com
 ads.nobid.com
 ads.rpgdot.com
-ads.starzd.com
 ads.themovienation.com
 ads.vnd89.com
 ads.wedodemos.com
@@ -857,6 +853,7 @@ popuserapparatus.com
 poshhateful.com
 potsaglu.net
 pq8ithtdw.com
+praght.tech
 prayexplodesyndrome.com
 prinksoncotic.com
 pro-ads.club
@@ -886,6 +883,7 @@ pyicbcxvs.com
 pzaovfjaja.in
 pzpvweoxjm.com
 qa-ads.nobid.com
+qa.shboshbok.com
 qahntenkyf.com
 qayuwjcpfxusg.website
 qcinouznrsvnqa.com
@@ -1035,7 +1033,6 @@ uaiysnrylsuyx.website
 uapafuxwnusear.com
 ueikno.com
 ugroocuw.net
-ugtflnqn.com
 ulmoyc.com
 unheadedsouptotal.com
 unkempt-hand.com
@@ -1058,6 +1055,7 @@ viiadr.com
 vivvuvkra.com
 vkeadqoff.com
 vmweb.net
+vncnu.com
 vr.ringentkenlore.com
 vsgdodqfjpdws.space
 vsgpxqdqk.com
@@ -1152,4 +1150,5 @@ guihua-china.com
 ping.kitidi.com
 pymx5.com
 sdk.conscent.in
+sync2ad.com
 tracker.toolpg.com
