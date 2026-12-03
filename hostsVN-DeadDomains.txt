@@ -106,8 +106,6 @@ fadsimz.com
 fadskiz.com
 gadskis.com
 madsecz.com
-advinci.net
-count.advinci.net
 a.optimizesrv.com
 ads.optimizesrv.com
 optimizesrv.com
@@ -208,8 +206,6 @@ ak.hetaruvg.com
 hetaruvg.com
 hetahien.com
 ak.hetahien.com
-ad-track.adiiix.com
-ads.adiiix.com
 media.evolv.ai
 participants.evolv.ai
 adserve.work
@@ -227,9 +223,6 @@ ads-trk.vidible.tv
 trk.vidible.tv
 clickcdn.co
 us.clickcdn.co
-delivery.taroads.com
-taroads.com
-hummingbird.mavencoalition.io
 fp-cdn.azureedge.net
 g2insights-cdn.azureedge.net
 loader-cdn.azureedge.net
@@ -241,13 +234,13 @@ cryptox-ads.io
 mat.cryptox-ads.io
 pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
-ads.livetv630.me
+ads.livetv626.me
 ads.livetv632.me
+ads.livetv633.me
 ads.livetv637.me
 ads.livetv655.me
-ads.livetv658.me
-ads.livetv664.me
-ads.livetv671.me
+ads.livetv670.me
+ads.livetv676.me
 ads.livetv681.me
 ads.livetv683.me
 ads.livetv686.me
@@ -255,7 +248,6 @@ ads.livetv687.me
 ads.livetv691.me
 ads.livetv697.me
 ads.livetv701.me
-ads.livetv703.me
 ads.livetv782.me
 ads.livetv790.me
 aj2556.bid
@@ -269,10 +261,9 @@ aj2629.bid
 aj2634.bid
 aj3007.bid
 aj3017.bid
+aj101.xyz
 cdn77.ssindserving.com
 ssindserving.com
-ss15.litvp.com
-ss29.litvp.com
 ankdoier.com
 click.eu.ankdoier.com
 tracking.eu.ankdoier.com
@@ -282,7 +273,9 @@ i.finallygotthexds.site
 novaonads.com
 www.novaonads.com
 adv.klick.vn
+demo.klick.vn
 euro.klick.vn
+klick.vn
 qc.klick.vn
 text1.klick.vn
 wakeup.klick.vn
@@ -448,6 +441,7 @@ boilhumoristpacifist.com
 boldchat.com
 bondleapedoasis.com
 boobausauhipsa.net
+boom.ro
 boustahe.com
 bouzechoby.net
 bpaqzithab.com
@@ -473,7 +467,6 @@ can-get-so.me
 cb.snoozyhayride.com
 cben1.net
 cdn.adimo.co
-cdn.easyads28.mobi
 cdrvrs.com
 ceksevairs.com
 centalkochab.com
@@ -505,7 +498,6 @@ csyxnkhvueuh.com
 culbhiaxntuh.in
 culmedpasses.cam
 cutescale.online
-d3jqverr.pro
 dalyio.com
 dalymix.com
 dalysh.com
@@ -573,7 +565,6 @@ fnzocmpkp.com
 forflygonom.com
 forlumineoner.com
 forspearowor.com
-fovcy1jg.pro
 foxtlytvs.com
 framestighterauthorize.com
 free.srcdn.xyz
@@ -719,7 +710,6 @@ magetrigla.com
 makafdsugxco.com
 malluktig.in
 manpowerspiritualunrented.com
-maobtqwrqrzxm.com
 marasgumpus.com
 martyrcontrol.com
 materialplayground.com
@@ -834,6 +824,7 @@ pebadu.com
 pekajmkimvx.com
 peppaping.xyz
 perfoliateratchetspecial.com
+periodpennavigation.com
 petasusawber.com
 phfzhmcuazx.com
 phoossax.net
@@ -853,7 +844,6 @@ popuserapparatus.com
 poshhateful.com
 potsaglu.net
 pq8ithtdw.com
-praght.tech
 prayexplodesyndrome.com
 prinksoncotic.com
 pro-ads.club
@@ -995,7 +985,6 @@ synapse22.net
 syndetstermine.com
 syochgrqwze.com
 sz.pyrulaupstage.qpon
-t.easyads28.mobi
 taqavmaplont.com
 taughtwandamazingly.com
 tcugibodvow.in
@@ -1033,6 +1022,7 @@ uaiysnrylsuyx.website
 uapafuxwnusear.com
 ueikno.com
 ugroocuw.net
+ugtflnqn.com
 ulmoyc.com
 unheadedsouptotal.com
 unkempt-hand.com
@@ -1097,6 +1087,7 @@ www.pro-ads.club
 www.propu.sh
 www.servsave.com
 www.shndrktrk.com
+x-traceur.com
 xcirtefata.in
 xgodpmdczzyza.com
 xmafrihkua.in
@@ -1150,5 +1141,4 @@ guihua-china.com
 ping.kitidi.com
 pymx5.com
 sdk.conscent.in
-sync2ad.com
 tracker.toolpg.com
