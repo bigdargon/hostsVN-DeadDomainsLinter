@@ -75,7 +75,6 @@ gop1.co
 img.gop1.co
 in1.gop1.co
 log.gop1.co
-offer.gop1.co
 aab.adxxx.com
 adxxx.com
 b.adxxx.com
@@ -208,6 +207,7 @@ hetahien.com
 ak.hetahien.com
 media.evolv.ai
 participants.evolv.ai
+jg.wensixuetang.com
 adserve.work
 cdn.adserve.work
 www.adserve.work
@@ -234,19 +234,18 @@ cryptox-ads.io
 mat.cryptox-ads.io
 pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
+statsperformdev.com
+dynamicads.statsperformdev.com
+smart-ads.statsperformdev.com
 ads.livetv626.me
 ads.livetv632.me
-ads.livetv633.me
-ads.livetv637.me
 ads.livetv655.me
 ads.livetv670.me
-ads.livetv676.me
 ads.livetv681.me
 ads.livetv683.me
 ads.livetv686.me
 ads.livetv687.me
 ads.livetv691.me
-ads.livetv697.me
 ads.livetv701.me
 ads.livetv782.me
 ads.livetv790.me
@@ -281,6 +280,13 @@ text1.klick.vn
 wakeup.klick.vn
 wakeup247.klick.vn
 www.klick.vn
+cdn.hbplatform.com
+hbplatform.com
+ads.kabbmedia.com
+delivery.kabbmedia.com
+images.kabbmedia.com
+kabbmedia.com
+adx.vn
 matomo.hicity.vn
 mautic.chetaomaysaigon.vn
 mautic.hicity.vn
@@ -299,6 +305,8 @@ analytics.jeoway.com
 jeoway.com
 platform.jeoway.com
 www.jeoway.com
+api.affmates.com
+storage.affmates.com
 wiinvent.com.vn
 embed.wiinvent.com.vn
 fly-ads.net
@@ -307,6 +315,7 @@ cdn.wataads.com
 wataads.com
 service.adlinknetwork.vn
 syndication.adlinknetwork.vn
+ads.6svn.com
 ads.cungcau.vn
 ads.homedy.net
 adv.autosurf.vn
@@ -318,6 +327,7 @@ www.sbbanner.com
 analytics.moneycat.vn
 log.smoney.vn
 log.tapchimattran.vn
+thongke.opencps.vn
 tracker.anime47.com
 b8zk2cl6bjs92j7ah8k2kzi92jf8ck9vj7v0z5bv2v3cj2azlp0c8z5vb7dt.me
 ch6p2aj2gh8zy5cm0px9ow7aj3tmzhtk6lzx2ch9xj7gx2jq1cj8v4jklz6b.me
@@ -363,12 +373,12 @@ ads.rpgdot.com
 ads.themovienation.com
 ads.vnd89.com
 ads.wedodemos.com
+adserver.barrapunto.com
 adsfac.eu
 adsfac.us
 adtoqbuejunef.com
 aerodynomach.com
 afcnuchxgo.com
-aff2.childish2x2.fun
 affcpatrk.com
 affiliates.devilfishpartners.com
 afrjhanwosa.com
@@ -481,9 +491,9 @@ claroly75.com
 clckysudks.com
 clenchedyouthmatching.com
 clickcompare.co.uk
-clickedyclick.com
 clicksmint.site
 clodderpickmaw.com
+cluster.adultworld.com
 cmdpeufwwou.com
 cnawrtrimk.com
 colonserve.com
@@ -553,7 +563,6 @@ exploreannihilationquicker.com
 ezdkixzdkr.com
 facebookad.for88vn.com
 fadzudvracat.com
-fafeyrfqyxwivk.com
 faqlikbid.com
 fbgbskzvbvzokr.com
 februaryexclusion.com
@@ -710,6 +719,7 @@ magetrigla.com
 makafdsugxco.com
 malluktig.in
 manpowerspiritualunrented.com
+maobtqwrqrzxm.com
 marasgumpus.com
 martyrcontrol.com
 materialplayground.com
@@ -725,6 +735,7 @@ mgyccfrshz.com
 miserablenobody.com
 mixedreading.com
 mizckufx.com
+mkaragqzeov.com
 mkejunomqar.com
 mkkvprwskq.com
 mobzeg.com
@@ -753,6 +764,7 @@ nd.prosilyingles.cyou
 ndha4sding6gf.com
 neoffic.com
 new-twinks.com
+newt1.adultworld.com
 nmasyykbucqj.com
 nonpareilanticipatedintention.com
 nossairt.net
@@ -937,7 +949,6 @@ sensorpluck.com
 septfd2em64eber.com
 servsave.com
 sfiannzilgi.com
-sharepointads.com
 shaughixefooz.net
 sheecmimty.net
 sheltermilligrammillions.com
@@ -978,7 +989,6 @@ strivesidewalk.com
 su.sulingvicaire.cyou
 sumbreta.com
 surfmusik-adserver.de
-swan-swan-goose.com
 swmswjvdpc.com
 swuojrovqf.com
 synapse22.net
@@ -1029,6 +1039,7 @@ unkempt-hand.com
 unsungpolicy.com
 untidyquestion.com
 unugilpcyxoep.com
+upr90.com
 urrfkabrkhxjat.com
 usheebainaut.com
 uumkcycj.com
@@ -1045,7 +1056,6 @@ viiadr.com
 vivvuvkra.com
 vkeadqoff.com
 vmweb.net
-vncnu.com
 vr.ringentkenlore.com
 vsgdodqfjpdws.space
 vsgpxqdqk.com
@@ -1090,6 +1100,7 @@ www.shndrktrk.com
 x-traceur.com
 xcirtefata.in
 xgodpmdczzyza.com
+xlx1.com
 xmafrihkua.in
 xnhhzlkr.com
 xnocffar.com
@@ -1111,6 +1122,7 @@ yo.hostalpitylus.shop
 yoshdeum.com
 yrhnw7h63.com
 yrocvgqilrmowj.com
+yu225.com
 yvcchjdiqzpog.rocks
 yx.crappininvein.shop
 yx.mousesprepuce.shop
@@ -1133,9 +1145,7 @@ zunsoach.com
 zwecnsakdbr.com
 zxgkuhqwwtcvc.website
 zyuwjxerthht.com
-a.master98.com
 bjdxhs.com
-d19ptbnuzhibkh.cloudfront.net
 fathomseo.com
 guihua-china.com
 ping.kitidi.com
