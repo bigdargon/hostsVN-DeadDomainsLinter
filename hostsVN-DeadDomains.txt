@@ -140,10 +140,7 @@ i.imstks.com
 imstks.com
 t.imstks.com
 www.imstks.com
-appier.xyz
-aixq-ps-sdk.appier.xyz
 aixq-streamlit.appier.xyz
-cdn.appier.xyz
 native-vpaid.winadx.com
 rewarded.winadx.com
 service.winadx.com
@@ -202,13 +199,17 @@ int.akisinn.me
 tok.akisinn.me
 int.vlancaa.site
 tok.vlancaa.site
+int.vlancaa.fun
+tok.vlancaa.fun
 ak.hetaruvg.com
 hetaruvg.com
 hetahien.com
 ak.hetahien.com
 media.evolv.ai
 participants.evolv.ai
-jg.wensixuetang.com
+cdn.ggsfq.com
+ggsfq.com
+www.ggsfq.com
 adserve.work
 cdn.adserve.work
 www.adserve.work
@@ -239,7 +240,9 @@ statsperformdev.com
 dynamicads.statsperformdev.com
 smart-ads.statsperformdev.com
 ads.livetv626.me
+ads.livetv630.me
 ads.livetv632.me
+ads.livetv658.me
 ads.livetv670.me
 ads.livetv681.me
 ads.livetv683.me
@@ -248,6 +251,7 @@ ads.livetv687.me
 ads.livetv691.me
 ads.livetv701.me
 ads.livetv782.me
+ads.livetv788.me
 aj2556.bid
 aj2557.bid
 aj2566.bid
@@ -365,7 +369,6 @@ admarket.network
 ads.cdn2-img.net
 ads.epltalk.com
 ads.fortunecity.com
-ads.nobid.com
 ads.rpgdot.com
 ads.themovienation.com
 ads.vnd89.com
@@ -499,6 +502,7 @@ connection1safety.com
 conopidlanai.qpon
 coolingvaluer.com
 corypha.veluredcorveenikko.cfd
+cpm-ad.com
 crabbychin.com
 creamssicsite.com
 cresfpho2ntesepapillo3.com
@@ -590,7 +594,6 @@ g0push.com
 ga.looserokaying.shop
 gadmagckfy.com
 gemmykaraoke.com
-geoqvcybdtn.com
 ggz48pxys.com
 ghudhopaxoks.in
 gi.bagwashhabeas.qpon
@@ -755,6 +758,7 @@ mytdsnet.com
 mz.elapsehorsier.cyou
 mz.proxysmjameson.cfd
 mzyvyjsq.com
+nagoverpayreimburse.com
 nationalgausewatrust.com
 native-track.com
 nativepu.sh
@@ -823,7 +827,6 @@ outoctillerytor.com
 outsliggooa.com
 ovmhwiccikr.com
 owbltnxzgxq.com
-oxen.hillcountrytexas.com
 ozmahtadn.com
 ozqoztrkoaj.com
 palaroleg.guru
@@ -834,7 +837,6 @@ pebadu.com
 pekajmkimvx.com
 peppaping.xyz
 perfoliateratchetspecial.com
-periodpennavigation.com
 petasusawber.com
 phfzhmcuazx.com
 phoossax.net
@@ -882,7 +884,6 @@ pwyamrbild.in
 pyicbcxvs.com
 pzaovfjaja.in
 pzpvweoxjm.com
-qa-ads.nobid.com
 qa.shboshbok.com
 qahntenkyf.com
 qayuwjcpfxusg.website
@@ -1052,6 +1053,7 @@ viamariller.com
 viiadr.com
 vivvuvkra.com
 vkeadqoff.com
+vmmpxl.com
 vmweb.net
 vr.ringentkenlore.com
 vsgdodqfjpdws.space
@@ -1089,6 +1091,7 @@ wr.amigojimbang.com
 wrothenitent.cyou
 wucdrynukof.in
 www.admarket.network
+www.cpm-ad.com
 www.phoossax.net
 www.pro-ads.club
 www.propu.sh
@@ -1141,6 +1144,7 @@ zwecnsakdbr.com
 zxgkuhqwwtcvc.website
 zyuwjxerthht.com
 bjdxhs.com
+d19ptbnuzhibkh.cloudfront.net
 fathomseo.com
 guihua-china.com
 pymx5.com
