@@ -238,7 +238,8 @@ sdk-api.cryptox-ads.io
 ads.livetv626.me
 ads.livetv630.me
 ads.livetv632.me
-ads.livetv658.me
+ads.livetv633.me
+ads.livetv637.me
 ads.livetv670.me
 ads.livetv681.me
 ads.livetv683.me
@@ -246,7 +247,7 @@ ads.livetv686.me
 ads.livetv687.me
 ads.livetv691.me
 ads.livetv701.me
-ads.livetv788.me
+ads.livetv790.me
 aj2556.bid
 aj2557.bid
 aj2566.bid
@@ -258,7 +259,6 @@ aj2629.bid
 aj2634.bid
 aj3007.bid
 aj3017.bid
-aj101.xyz
 cdn77.ssindserving.com
 ssindserving.com
 ankdoier.com
@@ -278,10 +278,14 @@ text1.klick.vn
 wakeup.klick.vn
 wakeup247.klick.vn
 www.klick.vn
+cdn.hbplatform.com
+hbplatform.com
 ads.kabbmedia.com
 delivery.kabbmedia.com
 images.kabbmedia.com
 kabbmedia.com
+k8s2.testcentre.vn
+testcentre.vn
 matomo.hicity.vn
 mautic.chetaomaysaigon.vn
 mautic.hicity.vn
@@ -317,6 +321,7 @@ adv.autosurf.vn
 adx.hoanggia.net.vn
 sbbanner.com
 trenddigital.vn
+ttus.tructiepbongda.me
 tvc.biphim.club
 www.sbbanner.com
 analytics.moneycat.vn
@@ -364,8 +369,10 @@ admarket.network
 ads.cdn2-img.net
 ads.epltalk.com
 ads.fortunecity.com
+ads.kitidi.com
 ads.rpgdot.com
 ads.themovienation.com
+ads.vnd89.com
 ads.wedodemos.com
 adserver.barrapunto.com
 adsfac.eu
@@ -374,9 +381,9 @@ adtoqbuejunef.com
 aerodynomach.com
 afcnuchxgo.com
 affcpatrk.com
-affiliates.devilfishpartners.com
 afrjhanwosa.com
 afrxixlnj.com
+afzotfwramzy.in
 agacelebir.com
 ah.eyesnamda.cfd
 ahdcrajmzbtvj.com
@@ -425,6 +432,7 @@ azzadgasf.in
 b0oie4xjeb4ite.com
 bahmemohod.com
 baithoph.net
+banners.dine.com
 barapolaran.shop
 basepush.com
 batomqsmoocc.com
@@ -440,6 +448,7 @@ biggedchocard.com
 blackbrake.com
 blchaucxhjg.com
 blueswordksh.com
+bmnejivbdr.com
 bmycupptafr.com
 boilhumoristpacifist.com
 boldchat.com
@@ -564,8 +573,10 @@ februaryexclusion.com
 fhujkvxcgfv.com
 fhyatbab.in
 fibqukktuv.in
+findingexchange.com
 fixavcha.in
 fnzocmpkp.com
+forflygonom.com
 forlumineoner.com
 forspearowor.com
 foxtlytvs.com
@@ -737,6 +748,7 @@ mobzeg.com
 moonoafy.net
 mountaindriftevolutiontechnologies.net
 ms.butylicrinsing.qpon
+mstoqchbixqa.com
 mtakpfquym.com
 mumazfqir.in
 murkymouse.online
@@ -846,6 +858,7 @@ popjoynorit.cfd
 popunder.ru
 popuserapparatus.com
 poshhateful.com
+posteritybenevolence.com
 potsaglu.net
 pq8ithtdw.com
 prayexplodesyndrome.com
@@ -1137,9 +1150,12 @@ zunsoach.com
 zwecnsakdbr.com
 zxgkuhqwwtcvc.website
 zyuwjxerthht.com
+a.master98.com
 bjdxhs.com
+csdian.net
 d19ptbnuzhibkh.cloudfront.net
 fathomseo.com
 guihua-china.com
+ping.kitidi.com
 pymx5.com
 sdk.conscent.in
