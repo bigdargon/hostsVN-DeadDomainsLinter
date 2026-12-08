@@ -52,6 +52,7 @@ torrentz.adclixx.net
 yahoo.adclixx.net
 yasni.adclixx.net
 zoover.adclixx.net
+static.cbsileads.com
 all.dspmulti.com
 dspmulti.com
 aj1090.online
@@ -106,6 +107,9 @@ fadsimz.com
 fadskiz.com
 gadskis.com
 madsecz.com
+advinci.net
+count.advinci.net
+www.advinci.net
 a.optimizesrv.com
 ads.optimizesrv.com
 optimizesrv.com
@@ -200,7 +204,6 @@ int.vlancaa.site
 tok.vlancaa.site
 int.vlancaa.fun
 tok.vlancaa.fun
-ak.hetaruvg.com
 hetaruvg.com
 hetahien.com
 ak.hetahien.com
@@ -224,6 +227,7 @@ ads-trk.vidible.tv
 trk.vidible.tv
 clickcdn.co
 us.clickcdn.co
+hummingbird.mavencoalition.io
 fp-cdn.azureedge.net
 g2insights-cdn.azureedge.net
 loader-cdn.azureedge.net
@@ -238,7 +242,6 @@ sdk-api.cryptox-ads.io
 ads.livetv626.me
 ads.livetv630.me
 ads.livetv632.me
-ads.livetv633.me
 ads.livetv637.me
 ads.livetv670.me
 ads.livetv681.me
@@ -278,8 +281,6 @@ text1.klick.vn
 wakeup.klick.vn
 wakeup247.klick.vn
 www.klick.vn
-cdn.hbplatform.com
-hbplatform.com
 ads.kabbmedia.com
 delivery.kabbmedia.com
 images.kabbmedia.com
@@ -315,17 +316,16 @@ wataads.com
 service.adlinknetwork.vn
 syndication.adlinknetwork.vn
 ads.6svn.com
+ads.cdvn.vip
 ads.cungcau.vn
 ads.homedy.net
 adv.autosurf.vn
 adx.hoanggia.net.vn
 sbbanner.com
 trenddigital.vn
-ttus.tructiepbongda.me
 tvc.biphim.club
 www.sbbanner.com
 analytics.moneycat.vn
-log.smoney.vn
 log.tapchimattran.vn
 report.mediahub.vn
 report2.mediahub.vn
@@ -378,6 +378,7 @@ adserver.barrapunto.com
 adsfac.eu
 adsfac.us
 adtoqbuejunef.com
+adz2you.com
 aerodynomach.com
 afcnuchxgo.com
 affcpatrk.com
@@ -706,7 +707,6 @@ lfalfehuq.com
 lfeorrzkua.com
 lfezjmxldv.com
 lfvvhemghapw.com
-lingamretene.com
 lispaircraftcraziness.com
 literalcorpulent.com
 littlecutecats.com
@@ -758,7 +758,6 @@ mutcheng.net
 mwekuzaj.com
 mybettermb.com
 myesutdnuyddu.com
-mytdsnet.com
 mz.elapsehorsier.cyou
 mz.proxysmjameson.cfd
 mzyvyjsq.com
@@ -850,6 +849,7 @@ physicalblueberry.com
 pi.bogtrotdowning.shop
 pietexture.com
 playsdonkey.com
+plusungratefulinstruction.com
 pnhoppacwh.com
 poawooptugroo.com
 pokreess.com
@@ -914,7 +914,6 @@ randxogc.com
 rankingchart.de
 rbergego.com
 rcyopmpfef.in
-rdipmrbwgvk.com
 reconditerake.com
 recoverystabilizevarmint.com
 red-article.pro
@@ -1005,7 +1004,6 @@ taughtwandamazingly.com
 tcugibodvow.in
 techourtoapingu.com
 templatein13.net
-terra8nb.com
 tevitpcfav.com
 textads.biz
 thaudray.com
@@ -1045,6 +1043,7 @@ unlinedsound.com
 unsungpolicy.com
 untidyquestion.com
 unugilpcyxoep.com
+upr90.com
 urrfkabrkhxjat.com
 usheebainaut.com
 uumkcycj.com
@@ -1128,6 +1127,7 @@ yo.hostalpitylus.shop
 yoshdeum.com
 yrhnw7h63.com
 yrocvgqilrmowj.com
+yu225.com
 yvcchjdiqzpog.rocks
 yx.crappininvein.shop
 yx.mousesprepuce.shop
@@ -1152,10 +1152,9 @@ zxgkuhqwwtcvc.website
 zyuwjxerthht.com
 a.master98.com
 bjdxhs.com
-csdian.net
-d19ptbnuzhibkh.cloudfront.net
 fathomseo.com
 guihua-china.com
 ping.kitidi.com
 pymx5.com
 sdk.conscent.in
+tracker.toolpg.com
