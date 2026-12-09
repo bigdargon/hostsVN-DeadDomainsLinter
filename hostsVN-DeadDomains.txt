@@ -49,6 +49,7 @@ crunchyroll.adclixx.net
 ox-d.adclixx.net
 serve.adclixx.net
 torrentz.adclixx.net
+yahoo.adclixx.net
 yasni.adclixx.net
 zoover.adclixx.net
 all.dspmulti.com
@@ -84,6 +85,7 @@ endpoint.adxxx.com
 es.adxxx.com
 iframe.adxxx.com
 iframe2.adxxx.com
+n.adxxx.com
 pl.adxxx.com
 pr.adxxx.com
 ru.adxxx.com
@@ -107,12 +109,6 @@ madsecz.com
 advinci.net
 count.advinci.net
 www.advinci.net
-a.optimizesrv.com
-ads.optimizesrv.com
-optimizesrv.com
-origin-ads.optimizesrv.com
-static.optimizesrv.com
-syndication.optimizesrv.com
 mobytrks.com
 go.mobytrks.com
 api.pvmax.net
@@ -203,6 +199,8 @@ ak.hetaruvg.com
 hetaruvg.com
 hetahien.com
 ak.hetahien.com
+ad-track.adiiix.com
+ads.adiiix.com
 media.evolv.ai
 participants.evolv.ai
 cdn.ggsfq.com
@@ -244,7 +242,6 @@ ads.livetv686.me
 ads.livetv687.me
 ads.livetv691.me
 ads.livetv701.me
-ads.livetv790.me
 aj2556.bid
 aj2557.bid
 aj2566.bid
@@ -303,7 +300,6 @@ cdn.wataads.com
 wataads.com
 service.adlinknetwork.vn
 syndication.adlinknetwork.vn
-ads.6svn.com
 ads.cdvn.vip
 ads.cungcau.vn
 ads.homedy.net
@@ -420,7 +416,6 @@ azzadgasf.in
 b0oie4xjeb4ite.com
 bahmemohod.com
 baithoph.net
-banners.dine.com
 barapolaran.shop
 basepush.com
 batomqsmoocc.com
@@ -816,6 +811,7 @@ outoctillerytor.com
 outsliggooa.com
 ovmhwiccikr.com
 owbltnxzgxq.com
+oxen.hillcountrytexas.com
 ozmahtadn.com
 ozqoztrkoaj.com
 palaroleg.guru
@@ -840,7 +836,6 @@ pnhoppacwh.com
 poawooptugroo.com
 pokreess.com
 pop-under.ru
-popjoynorit.cfd
 popunder.ru
 popuserapparatus.com
 poshhateful.com
@@ -867,7 +862,6 @@ pu3.biz
 pushazam.com
 pushlaram.com
 pushmeup.art
-pushmono.com
 pushqwer.com
 pw.oulapoat.qpon
 pwyamrbild.in
@@ -967,6 +961,7 @@ sotchoum.com
 soumehoo.net
 specially4u.net
 spitefulmotor.com
+splendidsugar.com
 sprayearthy.com
 spurioussteam.com
 spzzsykjwgplod.com
@@ -979,6 +974,7 @@ strivesidewalk.com
 su.sulingvicaire.cyou
 sumbreta.com
 surfmusik-adserver.de
+swesomepop.com
 swmswjvdpc.com
 swuojrovqf.com
 synapse22.net
@@ -1073,6 +1069,7 @@ whoursie.com
 whuwoawain.com
 widow5blackfr.com
 wijwunrcoo.com
+wiltiqkc.com
 witvfaojpzi.in
 wiwqhootrf.com
 wmllfxjjnjq.com
@@ -1143,4 +1140,5 @@ guihua-china.com
 ping.kitidi.com
 pymx5.com
 sdk.conscent.in
+stats.ultraffic.info
 tracker.toolpg.com
