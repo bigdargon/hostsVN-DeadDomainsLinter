@@ -52,6 +52,7 @@ torrentz.adclixx.net
 yahoo.adclixx.net
 yasni.adclixx.net
 zoover.adclixx.net
+beacon.statful.com
 all.dspmulti.com
 dspmulti.com
 aj1090.online
@@ -199,10 +200,9 @@ ak.hetaruvg.com
 hetaruvg.com
 hetahien.com
 ak.hetahien.com
-ad-track.adiiix.com
-ads.adiiix.com
 media.evolv.ai
 participants.evolv.ai
+jg.wensixuetang.com
 cdn.ggsfq.com
 ggsfq.com
 www.ggsfq.com
@@ -235,13 +235,22 @@ pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
 ads.livetv626.me
 ads.livetv632.me
+ads.livetv633.me
+ads.livetv655.me
+ads.livetv658.me
+ads.livetv664.me
 ads.livetv670.me
+ads.livetv673.me
+ads.livetv676.me
 ads.livetv681.me
 ads.livetv683.me
 ads.livetv686.me
 ads.livetv687.me
 ads.livetv691.me
+ads.livetv697.me
 ads.livetv701.me
+ads.livetv703.me
+ads.livetv782.me
 aj2556.bid
 aj2557.bid
 aj2566.bid
@@ -253,6 +262,7 @@ aj2629.bid
 aj2634.bid
 aj3007.bid
 aj3017.bid
+aj101.xyz
 cdn77.ssindserving.com
 ssindserving.com
 ankdoier.com
@@ -272,6 +282,7 @@ wakeup247.klick.vn
 www.klick.vn
 k8s2.testcentre.vn
 testcentre.vn
+adx.vn
 matomo.hicity.vn
 mautic.chetaomaysaigon.vn
 mautic.hicity.vn
@@ -292,8 +303,6 @@ platform.jeoway.com
 www.jeoway.com
 wiinvent.com.vn
 embed.wiinvent.com.vn
-ff.imacdn.com
-sponsor.imacdn.com
 fly-ads.net
 tags.fly-ads.net
 cdn.wataads.com
@@ -305,6 +314,7 @@ ads.cungcau.vn
 ads.homedy.net
 adv.autosurf.vn
 adx.hoanggia.net.vn
+qc.mhsolution.vn
 sbbanner.com
 trenddigital.vn
 tvc.biphim.club
@@ -365,6 +375,7 @@ adz2you.com
 aerodynomach.com
 afcnuchxgo.com
 affcpatrk.com
+affiliates.devilfishpartners.com
 afrjhanwosa.com
 afrxixlnj.com
 afzotfwramzy.in
@@ -416,6 +427,7 @@ azzadgasf.in
 b0oie4xjeb4ite.com
 bahmemohod.com
 baithoph.net
+banner.bw88.io
 barapolaran.shop
 basepush.com
 batomqsmoocc.com
@@ -469,6 +481,7 @@ cgqcuskbtcusxl.com
 chaipoksore.com
 charmshoist.com
 childhoodstudioconversation.com
+chitika.net
 choupsee.com
 cidtunppinhi.in
 ciksolre.net
@@ -500,6 +513,7 @@ dalysv.com
 datatoreplicas.com
 db.peshitomohr.qpon
 dbxexsnxxzwwo.com
+dd1xbevqx.com
 ddyejopzyjxxzf.com
 deckdistant.com
 denetsuk.com
@@ -513,7 +527,6 @@ disrespectpreceding.com
 dithodackee.com
 dmdxzdhu.com
 dnemkhkbsdbl.com
-dotyruntchan.com
 dowerlesssightseehow.com
 dozubatan.com
 dryhachug.in
@@ -609,7 +622,6 @@ hentaicounter.com
 hhbwhgtciqe.com
 hixwwert.in
 hj.combusteschel.shop
-hnzjxjfepbpr.com
 hpzplstvlj.com
 hqhxfrcxxky.com
 hurarwjrirti.com
@@ -823,7 +835,6 @@ pekajmkimvx.com
 peppaping.xyz
 perfoliateratchetspecial.com
 petasusawber.com
-phfzhmcuazx.com
 phoossax.net
 phortaub.com
 phumagrose.com
@@ -836,6 +847,7 @@ pnhoppacwh.com
 poawooptugroo.com
 pokreess.com
 pop-under.ru
+popjoynorit.cfd
 popunder.ru
 popuserapparatus.com
 poshhateful.com
@@ -862,6 +874,7 @@ pu3.biz
 pushazam.com
 pushlaram.com
 pushmeup.art
+pushmono.com
 pushqwer.com
 pw.oulapoat.qpon
 pwyamrbild.in
@@ -1140,5 +1153,3 @@ guihua-china.com
 ping.kitidi.com
 pymx5.com
 sdk.conscent.in
-stats.ultraffic.info
-tracker.toolpg.com

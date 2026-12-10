@@ -177,6 +177,7 @@ app.zingmp3.pro
 apphdbank.fun
 apple-vn.shop
 apple.icloud.mar-kt.com.mx
+apple.support-maps.live
 applecare-icloud.com
 applestorevn.com
 appvaytien.vn
@@ -500,7 +501,6 @@ dichvucong.dancuso.com
 dichvucong.dinhdanhcutru.com
 dichvucong.dulieuquocgia.com
 dichvucong.hgov.net
-dichvucong.hhghv.com
 dichvucong.hhlpa.com
 dichvucong.kgov.net
 dichvucong.lgov.net
@@ -511,6 +511,7 @@ dichvucong.tkgov.com
 dichvucong.vgovn.net
 dichvucong.vsgov.com
 dichvucong.xgovn.net
+dichvucong.zlgov.com
 dichvucong.zvgov.com
 dichvucongbaohiemxahoi.com
 dichvudaohantindung.com
@@ -693,7 +694,6 @@ ffz-garena-membership.com
 fhdd8431.com
 fhef11.com
 ficonexchange.com
-fiinvesok.vip
 filavietnamve.com
 file-store2.xyz
 file-store4.xyz
@@ -849,6 +849,7 @@ github-scanner.com
 gl0a7loeki02do.com
 globalsellingads.com
 globalshopping.website
+gmshopping.shop
 go-livanova.cyou
 goplay88.me
 goshop.vin
@@ -2431,7 +2432,6 @@ shopnamciu.vn
 shopnamlay.info
 shopnamlayff.com
 shopnapkimcuong.com
-shopnapre.com
 shopne035.com
 shopne188.com
 shopne306.net
