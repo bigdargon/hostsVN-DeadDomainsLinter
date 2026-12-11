@@ -230,7 +230,7 @@ pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
 ads.livetv626.me
 ads.livetv632.me
-ads.livetv633.me
+ads.livetv640.me
 ads.livetv655.me
 ads.livetv670.me
 ads.livetv676.me
@@ -240,6 +240,7 @@ ads.livetv686.me
 ads.livetv691.me
 ads.livetv701.me
 ads.livetv782.me
+ads.livetv785.me
 aj2556.bid
 aj2557.bid
 aj2566.bid
@@ -303,11 +304,11 @@ adv.autosurf.vn
 adx.hoanggia.net.vn
 sbbanner.com
 trenddigital.vn
+ttus.tructiepbongda.me
 tvc.biphim.club
 www.sbbanner.com
 analytics.moneycat.vn
 log.tapchimattran.vn
-thongke.opencps.vn
 tracker.anime47.com
 b8zk2cl6bjs92j7ah8k2kzi92jf8ck9vj7v0z5bv2v3cj2azlp0c8z5vb7dt.me
 ch6p2aj2gh8zy5cm0px9ow7aj3tmzhtk6lzx2ch9xj7gx2jq1cj8v4jklz6b.me
@@ -349,6 +350,7 @@ ads.epltalk.com
 ads.fortunecity.com
 ads.kitidi.com
 ads.rpgdot.com
+ads.starzd.com
 ads.themovienation.com
 ads.vnd89.com
 adserver.barrapunto.com
@@ -358,7 +360,6 @@ adz2you.com
 aerodynomach.com
 afcnuchxgo.com
 affcpatrk.com
-affiliates.devilfishpartners.com
 afrjhanwosa.com
 afrxixlnj.com
 afzotfwramzy.in
@@ -488,6 +489,7 @@ csyxnkhvueuh.com
 culbhiaxntuh.in
 culmedpasses.cam
 cutescale.online
+d3j8pfor58pj90.cloudfront.net
 dalyio.com
 dalymix.com
 dalysh.com
@@ -667,7 +669,6 @@ kmfwrqdp.com
 kneeansweras.com
 knkkpmtdesg.com
 konradsheriff.com
-ksvjmvrjjo.com
 kuqfudazkn.com
 kvkaa.com
 kx.upturnsidoist.cyou
@@ -677,7 +678,6 @@ lactolwant.com
 lavnkios.in
 ldjsypolwypxy.space
 lduohrmhrme.com
-leafy-feel.com
 leglikedescantwonder.com
 lfalfehuq.com
 lfeorrzkua.com
@@ -785,7 +785,6 @@ ojwoqdpiwdt.com
 okjmiqaqjakm.in
 oljqobudyusf.com
 ommentsere.biz
-on-mobi.com
 onemboaran.com
 onstunkyr.com
 oofmhbmqdn.com
@@ -795,6 +794,7 @@ opzazcvitci.com
 oqhbgxvk.com
 oranegfodnd.com
 orbor700.com
+organizationwoundedvast.com
 orlotalers.com
 orqmimfug.in
 orylhull.com
@@ -806,7 +806,6 @@ outoctillerytor.com
 outsliggooa.com
 ovmhwiccikr.com
 owbltnxzgxq.com
-oxen.hillcountrytexas.com
 ozmahtadn.com
 ozqoztrkoaj.com
 palaroleg.guru
@@ -1132,6 +1131,7 @@ zyuwjxerthht.com
 a.master98.com
 bjdxhs.com
 fathomseo.com
+gf.umenglog.com
 guihua-china.com
 ping.kitidi.com
 pymx5.com
