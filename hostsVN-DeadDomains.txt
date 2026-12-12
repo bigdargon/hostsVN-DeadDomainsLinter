@@ -52,7 +52,6 @@ torrentz.adclixx.net
 yahoo.adclixx.net
 yasni.adclixx.net
 zoover.adclixx.net
-beacon.statful.com
 all.dspmulti.com
 dspmulti.com
 aj1090.online
@@ -110,6 +109,12 @@ madsecz.com
 advinci.net
 count.advinci.net
 www.advinci.net
+a.optimizesrv.com
+ads.optimizesrv.com
+optimizesrv.com
+origin-ads.optimizesrv.com
+static.optimizesrv.com
+syndication.optimizesrv.com
 mobytrks.com
 go.mobytrks.com
 api.pvmax.net
@@ -138,6 +143,10 @@ i.imstks.com
 imstks.com
 t.imstks.com
 www.imstks.com
+appier.xyz
+aixq-ps-sdk.appier.xyz
+aixq-streamlit.appier.xyz
+cdn.appier.xyz
 native-vpaid.winadx.com
 rewarded.winadx.com
 service.winadx.com
@@ -228,11 +237,15 @@ cryptox-ads.io
 mat.cryptox-ads.io
 pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
+statsperformdev.com
+dynamicads.statsperformdev.com
+smart-ads.statsperformdev.com
 ads.livetv626.me
 ads.livetv632.me
 ads.livetv640.me
 ads.livetv655.me
 ads.livetv670.me
+ads.livetv671.me
 ads.livetv676.me
 ads.livetv681.me
 ads.livetv683.me
@@ -298,16 +311,17 @@ cdn.wataads.com
 wataads.com
 service.adlinknetwork.vn
 syndication.adlinknetwork.vn
+ads.6svn.com
 ads.cungcau.vn
 ads.homedy.net
 adv.autosurf.vn
 adx.hoanggia.net.vn
 sbbanner.com
 trenddigital.vn
-ttus.tructiepbongda.me
 tvc.biphim.club
 www.sbbanner.com
 analytics.moneycat.vn
+log.smoney.vn
 log.tapchimattran.vn
 tracker.anime47.com
 b8zk2cl6bjs92j7ah8k2kzi92jf8ck9vj7v0z5bv2v3cj2azlp0c8z5vb7dt.me
@@ -333,6 +347,7 @@ z8g0wlq5p0f6jg3k7eh2kyd58hjeskx0w9g5eu7q3m5hyq8l0xwofj3ap2nv.me
 540creative.net
 734map.net
 7777align.net
+79xmz3lmss.com
 940functions.net
 970vantage.net
 9gg23.com
@@ -342,13 +357,14 @@ abruptroad.com
 abvfupqkyaj.in
 acsshufxnu.com
 aczopdxfy.com
+adclick.com
 adgardener.com
 adigi.icu
 admarket.network
 ads.cdn2-img.net
 ads.epltalk.com
 ads.fortunecity.com
-ads.kitidi.com
+ads.nobid.com
 ads.rpgdot.com
 ads.starzd.com
 ads.themovienation.com
@@ -400,6 +416,7 @@ atdxamakqo.in
 atp.io
 atrmkoopdlhu.com
 avhkihpfabt.com
+aweprt.com
 awjojjrimaf.in
 awqmgvpbarmhyw.com
 axisuptown.com
@@ -489,7 +506,6 @@ csyxnkhvueuh.com
 culbhiaxntuh.in
 culmedpasses.cam
 cutescale.online
-d3j8pfor58pj90.cloudfront.net
 dalyio.com
 dalymix.com
 dalysh.com
@@ -571,6 +587,7 @@ funpageexchange.com
 futcceabr.com
 fvmfdzpwbm.com
 fxclix.com
+fxtfdnbwlp.com
 g0push.com
 ga.looserokaying.shop
 gadmagckfy.com
@@ -669,6 +686,7 @@ kmfwrqdp.com
 kneeansweras.com
 knkkpmtdesg.com
 konradsheriff.com
+ksvjmvrjjo.com
 kuqfudazkn.com
 kvkaa.com
 kx.upturnsidoist.cyou
@@ -678,6 +696,7 @@ lactolwant.com
 lavnkios.in
 ldjsypolwypxy.space
 lduohrmhrme.com
+leafy-feel.com
 leglikedescantwonder.com
 lfalfehuq.com
 lfeorrzkua.com
@@ -694,6 +713,7 @@ lu.hymenicshi.qpon
 lufdzaqcoadm.com
 luxope.com
 lvesfrucnt.com
+lziawdwi.in
 m.hue2b.com
 made2you.com
 mafrarc3e9h.com
@@ -768,6 +788,7 @@ oaphoace.net
 obdshyohcog.com
 oblolrvce.in
 obnoljac.com
+obzdiqozp.in
 oclasrv.com
 od.stimefloccus.shop
 odloqsduxqha.in
@@ -864,6 +885,7 @@ pwyamrbild.in
 pyicbcxvs.com
 pzaovfjaja.in
 pzpvweoxjm.com
+qa-ads.nobid.com
 qa.shboshbok.com
 qahntenkyf.com
 qayuwjcpfxusg.website
@@ -1130,9 +1152,9 @@ zxgkuhqwwtcvc.website
 zyuwjxerthht.com
 a.master98.com
 bjdxhs.com
+d19ptbnuzhibkh.cloudfront.net
 fathomseo.com
 gf.umenglog.com
 guihua-china.com
-ping.kitidi.com
 pymx5.com
 sdk.conscent.in
