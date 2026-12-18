@@ -1,10 +1,3 @@
-heyzap.com
-ads.heyzap.com
-android.heyzap.com
-sdk.heyzap.com
-www.heyzap.com
-med.heyzap.com
-x.heyzap.com
 admax.nexage.com
 ads.nexage.com
 bos.ads.nexage.com
@@ -231,7 +224,6 @@ ads-trk.vidible.tv
 trk.vidible.tv
 clickcdn.co
 us.clickcdn.co
-hummingbird.mavencoalition.io
 fp-cdn.azureedge.net
 g2insights-cdn.azureedge.net
 loader-cdn.azureedge.net
@@ -389,7 +381,6 @@ adz2you.com
 aerodynomach.com
 afcnuchxgo.com
 affcpatrk.com
-affiliates.devilfishpartners.com
 afrjhanwosa.com
 afrxixlnj.com
 afzotfwramzy.in
@@ -669,7 +660,6 @@ isolatedfrom82.com
 itgiblean.com
 itheatmoran.com
 itletroec.com
-ivdjs.com
 iy.agynarysyun.cyou
 jabobdfufaqt.in
 jailorscoman.cfd
@@ -997,7 +987,6 @@ soccercadencefridge.com
 soggy-surround.com
 solutions2000.com
 sortable.com
-sotchoum.com
 soumehoo.net
 southabsorbed.com
 specially4u.net
