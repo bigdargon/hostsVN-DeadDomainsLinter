@@ -232,7 +232,6 @@ mat.cryptox-ads.io
 pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
 ads.livetv626.me
-ads.livetv630.me
 ads.livetv632.me
 ads.livetv640.me
 ads.livetv655.me
@@ -358,7 +357,6 @@ admarket.network
 ads.cdn2-img.net
 ads.epltalk.com
 ads.fortunecity.com
-ads.kitidi.com
 ads.nobid.com
 ads.rpgdot.com
 ads.starzd.com
@@ -1142,5 +1140,4 @@ bjdxhs.com
 d19ptbnuzhibkh.cloudfront.net
 fathomseo.com
 guihua-china.com
-ping.kitidi.com
 pymx5.com
