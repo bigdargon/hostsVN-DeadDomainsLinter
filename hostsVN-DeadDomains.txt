@@ -137,10 +137,6 @@ i.imstks.com
 imstks.com
 t.imstks.com
 www.imstks.com
-appier.xyz
-aixq-ps-sdk.appier.xyz
-aixq-streamlit.appier.xyz
-cdn.appier.xyz
 native-vpaid.winadx.com
 rewarded.winadx.com
 service.winadx.com
@@ -197,8 +193,6 @@ image.b91vip.com
 www.b91vip.com
 int.vlancaa.site
 tok.vlancaa.site
-int.vlancaa.fun
-tok.vlancaa.fun
 ak.hetaruvg.com
 hetaruvg.com
 hetahien.com
@@ -237,15 +231,11 @@ cryptox-ads.io
 mat.cryptox-ads.io
 pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
-statsperformdev.com
-dynamicads.statsperformdev.com
-smart-ads.statsperformdev.com
 ads.livetv626.me
 ads.livetv630.me
 ads.livetv632.me
 ads.livetv640.me
 ads.livetv655.me
-ads.livetv664.me
 ads.livetv670.me
 ads.livetv671.me
 ads.livetv681.me
@@ -374,7 +364,6 @@ ads.rpgdot.com
 ads.starzd.com
 ads.themovienation.com
 ads.vnd89.com
-ads.wedodemos.com
 adsclick.cc
 adserver.barrapunto.com
 adsfac.us
@@ -883,7 +872,6 @@ ptoushoa.com
 pttuzodqkbgv.com
 ptuzrywmega.com
 pu3.biz
-public.wedodemos.com
 pushazam.com
 pushlaram.com
 pushmeup.art
