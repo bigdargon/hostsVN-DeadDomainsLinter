@@ -195,7 +195,6 @@ int.vlancaa.site
 tok.vlancaa.site
 ak.hetaruvg.com
 hetaruvg.com
-hetahien.com
 ak.hetahien.com
 ad-track.adiiix.com
 ads.adiiix.com
@@ -233,13 +232,14 @@ pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
 ads.livetv626.me
 ads.livetv632.me
+ads.livetv637.me
 ads.livetv640.me
-ads.livetv655.me
 ads.livetv670.me
 ads.livetv671.me
 ads.livetv681.me
 ads.livetv683.me
 ads.livetv686.me
+ads.livetv687.me
 ads.livetv691.me
 ads.livetv701.me
 ads.livetv785.me
@@ -298,6 +298,8 @@ platform.jeoway.com
 www.jeoway.com
 wiinvent.com.vn
 embed.wiinvent.com.vn
+ff.imacdn.com
+sponsor.imacdn.com
 fly-ads.net
 tags.fly-ads.net
 cdn.wataads.com
@@ -316,7 +318,6 @@ trenddigital.vn
 tvc.biphim.club
 www.sbbanner.com
 analytics.moneycat.vn
-analytics.zatomac.vn
 log.tapchimattran.vn
 thongke.opencps.vn
 tracker.anime47.com
@@ -371,6 +372,7 @@ adz2you.com
 aerodynomach.com
 afcnuchxgo.com
 affcpatrk.com
+affiliates.devilfishpartners.com
 afrjhanwosa.com
 afrxixlnj.com
 afzotfwramzy.in
@@ -807,6 +809,7 @@ okjmiqaqjakm.in
 oljqobudyusf.com
 omciecoa37tw4.com
 ommentsere.biz
+on-mobi.com
 onstunkyr.com
 oofmhbmqdn.com
 optimal730.com
@@ -1016,6 +1019,7 @@ torroclk.com
 tpnads.com
 tqgyzwquwu.com
 tqvnfnotrhyfl.site
+track.getmydeals.net
 traktrafficflow.com
 tranquilside.com
 trustlearningclearly.com
@@ -1051,6 +1055,7 @@ viiadr.com
 vivvuvkra.com
 vkeadqoff.com
 vmmpxl.com
+vmweb.net
 vr.ringentkenlore.com
 vsgdodqfjpdws.space
 vsgpxqdqk.com
@@ -1069,7 +1074,6 @@ wedgierbirsit.com
 welcomingaccompanyeffort.com
 wellmadefrog.com
 wgkqywcf.com
-wgtyvqbfkxg.com
 whazugho.com
 whuwoawain.com
 widow5blackfr.com
@@ -1141,3 +1145,4 @@ d19ptbnuzhibkh.cloudfront.net
 fathomseo.com
 guihua-china.com
 pymx5.com
+tracker.toolpg.com
