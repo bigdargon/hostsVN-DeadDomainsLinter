@@ -54,7 +54,6 @@ aj1754.online
 aj1855.online
 aj1863.online
 aj2142.online
-aj2274.online
 aj2393.online
 aj2412.online
 aj2430.online
@@ -132,7 +131,6 @@ c.mstorer.net
 m.mstorer.net
 mstorer.net
 read.your-notice.com
-video.your-notice.com
 www.your-notice.com
 your-notice.com
 ei.imstks.com
@@ -198,6 +196,8 @@ int.akisinn.me
 tok.akisinn.me
 int.vlancaa.site
 tok.vlancaa.site
+int.vlancaa.fun
+tok.vlancaa.fun
 ak.hetaruvg.com
 hetaruvg.com
 hetahien.com
@@ -225,6 +225,7 @@ ads-trk.vidible.tv
 trk.vidible.tv
 clickcdn.co
 us.clickcdn.co
+hummingbird.mavencoalition.io
 fp-cdn.azureedge.net
 g2insights-cdn.azureedge.net
 loader-cdn.azureedge.net
@@ -237,8 +238,11 @@ mat.cryptox-ads.io
 pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
 ads.livetv626.me
+ads.livetv630.me
 ads.livetv632.me
-ads.livetv640.me
+ads.livetv633.me
+ads.livetv658.me
+ads.livetv664.me
 ads.livetv670.me
 ads.livetv681.me
 ads.livetv683.me
@@ -246,6 +250,8 @@ ads.livetv686.me
 ads.livetv691.me
 ads.livetv697.me
 ads.livetv701.me
+ads.livetv703.me
+ads.livetv782.me
 ads.livetv785.me
 aj2556.bid
 aj2557.bid
@@ -316,6 +322,8 @@ tvc.biphim.club
 www.sbbanner.com
 analytics.moneycat.vn
 log.tapchimattran.vn
+report.mediahub.vn
+report2.mediahub.vn
 thongke.opencps.vn
 tracker.anime47.com
 b8zk2cl6bjs92j7ah8k2kzi92jf8ck9vj7v0z5bv2v3cj2azlp0c8z5vb7dt.me
@@ -355,11 +363,13 @@ admarket.network
 ads.cdn2-img.net
 ads.epltalk.com
 ads.fortunecity.com
+ads.kitidi.com
 ads.nobid.com
 ads.rpgdot.com
 ads.starzd.com
 ads.themovienation.com
 ads.vnd89.com
+ads.wedodemos.com
 adsclick.cc
 adserver.barrapunto.com
 adsfac.us
@@ -368,7 +378,6 @@ adwitserver.com
 adz2you.com
 aerodynomach.com
 afcnuchxgo.com
-affcpatrk.com
 affiliates.devilfishpartners.com
 afrjhanwosa.com
 afrxixlnj.com
@@ -385,6 +394,7 @@ ak.atclauncheran.com
 ak.offstaryutor.com
 alia-iso.com
 allaqxoh.com
+alwfuwanl.in
 am.diecasepachas.cyou
 am.teindpumpage.cfd
 amare.agency
@@ -475,16 +485,15 @@ choconart.com
 choupsee.com
 cidtunppinhi.in
 ciksolre.net
+cilsammwcblcv.com
 claroly75.com
 clckysudks.com
 clenchedyouthmatching.com
 clickcompare.co.uk
 clicksmint.site
-clodderpickmaw.com
 cmdpeufwwou.com
 cnawrtrimk.com
 colonserve.com
-conceiveerrandblend.com
 connection1safety.com
 conopidlanai.qpon
 coolingvaluer.com
@@ -498,8 +507,8 @@ csyxnkhvueuh.com
 culbhiaxntuh.in
 culmedpasses.cam
 cutescale.online
+d3j8pfor58pj90.cloudfront.net
 dalyio.com
-dalymix.com
 dalysh.com
 dalysv.com
 datatoreplicas.com
@@ -508,7 +517,6 @@ dbxexsnxxzwwo.com
 dd1xbevqx.com
 ddyejopzyjxxzf.com
 deckdistant.com
-denetsuk.com
 depreciatorybollocksupkitchen.com
 detachmentoccasionedarena.com
 deviatestartblock.com
@@ -604,8 +612,6 @@ gocxnnxiy.com
 goodnesstamper.com
 gq.binesyorker.com
 gtuzanksz.com
-gv.habitanchowses.cyou
-gxzkljfo.com
 gylxwpwabgp.com
 hardlycompanionelongated.com
 hccxwfunnpxngz.com
@@ -665,7 +671,6 @@ joudauhee.com
 jpcrtqakzrlqy.space
 jqvhnbxtwze.com
 jqyryzrbuqpfp.space
-jrmkpvntxat.com
 jsudwyjduktw.com
 jufbcunisak.com
 jvntctypey.com
@@ -696,11 +701,9 @@ lduohrmhrme.com
 leafy-feel.com
 leglikedescantwonder.com
 lfalfehuq.com
-lfeorrzkua.com
 lfezjmxldv.com
 lfvvhemghapw.com
 linkedupwards.com
-lispaircraftcraziness.com
 literalcorpulent.com
 littlecutecats.com
 lizzworld.site
@@ -809,6 +812,7 @@ ommentsere.biz
 on-mobi.com
 onstunkyr.com
 oofmhbmqdn.com
+operatorexperienced.com
 optimal730.com
 opvanillishan.com
 opzazcvitci.com
@@ -847,6 +851,7 @@ pi.bogtrotdowning.shop
 pietexture.com
 playsdonkey.com
 plusungratefulinstruction.com
+pmakzeshoa.in
 pnhoppacwh.com
 pokreess.com
 pop-under.ru
@@ -871,6 +876,7 @@ ptoushoa.com
 pttuzodqkbgv.com
 ptuzrywmega.com
 pu3.biz
+public.wedodemos.com
 pushazam.com
 pushlaram.com
 pushmeup.art
@@ -938,7 +944,6 @@ ru.pintidmalmy.cyou
 rumadel.com
 rupmnmephml.com
 ruwjkygaxo.com
-rvjoiedxxq.com
 rwulzuaqsafn.com
 ryxbowubroqka.online
 sanoslkut.in
@@ -984,10 +989,8 @@ squeegetirret.cyou
 stay.decentralappps.com
 stelinnhy.in
 stootsou.net
-strivesidewalk.com
 su.sulingvicaire.cyou
 sumbreta.com
-surfmusik-adserver.de
 swesomepop.com
 swmswjvdpc.com
 swuojrovqf.com
@@ -997,11 +1000,11 @@ syochgrqwze.com
 sz.pyrulaupstage.qpon
 taqavmaplont.com
 taughtwandamazingly.com
-tcugibodvow.in
 templatein13.net
 terra8nb.com
 tevitpcfav.com
 textads.biz
+thanksgivingdelights.name
 theekedgleamed.com
 thripelbertie.website
 tilqwekuszfa.com
@@ -1063,7 +1066,6 @@ vwahacrubri.com
 vz.winkletimburse.cfd
 w.1igzn4xcl7fne6b.cfd
 walkingtutor.com
-waymarkgentiin.com
 wd.macherabemaim.shop
 wdlyhnddxm.com
 websponsors.com
@@ -1142,5 +1144,6 @@ a.master98.com
 bjdxhs.com
 fathomseo.com
 guihua-china.com
+ping.kitidi.com
 pymx5.com
 stats.ultraffic.info
