@@ -254,7 +254,6 @@ ads.livetv697.me
 ads.livetv701.me
 ads.livetv703.me
 ads.livetv782.me
-ads.livetv785.me
 aj2556.bid
 aj2557.bid
 aj2566.bid
@@ -326,7 +325,6 @@ analytics.moneycat.vn
 log.tapchimattran.vn
 report.mediahub.vn
 report2.mediahub.vn
-thongke.opencps.vn
 tracker.anime47.com
 b8zk2cl6bjs92j7ah8k2kzi92jf8ck9vj7v0z5bv2v3cj2azlp0c8z5vb7dt.me
 ch6p2aj2gh8zy5cm0px9ow7aj3tmzhtk6lzx2ch9xj7gx2jq1cj8v4jklz6b.me
@@ -371,7 +369,6 @@ ads.rpgdot.com
 ads.starzd.com
 ads.themovienation.com
 ads.vnd89.com
-ads.wedodemos.com
 adsclick.cc
 adserver.barrapunto.com
 adsfac.us
@@ -887,7 +884,6 @@ ptoushoa.com
 pttuzodqkbgv.com
 ptuzrywmega.com
 pu3.biz
-public.wedodemos.com
 pushazam.com
 pushlaram.com
 pushmeup.art
