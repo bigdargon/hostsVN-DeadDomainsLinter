@@ -238,9 +238,6 @@ cryptox-ads.io
 mat.cryptox-ads.io
 pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
-statsperformdev.com
-dynamicads.statsperformdev.com
-smart-ads.statsperformdev.com
 ads.livetv626.me
 ads.livetv630.me
 ads.livetv632.me
@@ -327,7 +324,6 @@ ttus.tructiepbongda.me
 tvc.biphim.club
 www.sbbanner.com
 analytics.moneycat.vn
-log.smoney.vn
 log.tapchimattran.vn
 report.mediahub.vn
 report2.mediahub.vn
@@ -356,9 +352,7 @@ z8g0wlq5p0f6jg3k7eh2kyd58hjeskx0w9g5eu7q3m5hyq8l0xwofj3ap2nv.me
 940functions.net
 970vantage.net
 9gg23.com
-abmkupxixavk.in
 abpziztci.in
-abruptroad.com
 abvfupqkyaj.in
 acsshufxnu.com
 aczopdxfy.com
