@@ -281,8 +281,6 @@ text1.klick.vn
 wakeup.klick.vn
 wakeup247.klick.vn
 www.klick.vn
-k8s2.testcentre.vn
-testcentre.vn
 matomo.hicity.vn
 mautic.chetaomaysaigon.vn
 mautic.hicity.vn
@@ -363,7 +361,6 @@ admarket.network
 ads.cdn2-img.net
 ads.epltalk.com
 ads.fortunecity.com
-ads.kitidi.com
 ads.rpgdot.com
 ads.starzd.com
 ads.themovienation.com
@@ -553,6 +550,7 @@ erpqkcfvsjjyap.com
 espionagegardenerthicket.com
 estat.com
 evzhzppj5kel.com
+expensivelikeness.com
 exploreannihilationquicker.com
 ezdkixzdkr.com
 facebookad.for88vn.com
@@ -747,6 +745,7 @@ mobzeg.com
 moonoafy.net
 mountaindriftevolutiontechnologies.net
 mrycibqutoz.com
+ms.butylicrinsing.qpon
 mstoqchbixqa.com
 mtakpfquym.com
 mumazfqir.in
@@ -1042,6 +1041,7 @@ urgerrebasis.com
 urrfkabrkhxjat.com
 uumkcycj.com
 uvopoefe.com
+vabpfbbtzs.com
 vc.colpwoofell.qpon
 vcqclbetewdnq.website
 vd.bundthoecake.cyou
@@ -1141,6 +1141,4 @@ bjdxhs.com
 d19ptbnuzhibkh.cloudfront.net
 fathomseo.com
 guihua-china.com
-ping.kitidi.com
 pymx5.com
-stats.ultraffic.info
