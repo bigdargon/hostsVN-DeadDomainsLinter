@@ -241,7 +241,6 @@ pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
 ads.livetv626.me
 ads.livetv632.me
-ads.livetv633.me
 ads.livetv637.me
 ads.livetv655.me
 ads.livetv658.me
@@ -301,8 +300,6 @@ platform.jeoway.com
 www.jeoway.com
 wiinvent.com.vn
 embed.wiinvent.com.vn
-ff.imacdn.com
-sponsor.imacdn.com
 fly-ads.net
 tags.fly-ads.net
 cdn.wataads.com
@@ -1138,7 +1135,6 @@ zwecnsakdbr.com
 zxgkuhqwwtcvc.website
 zyuwjxerthht.com
 bjdxhs.com
-d19ptbnuzhibkh.cloudfront.net
 fathomseo.com
 guihua-china.com
 pymx5.com
