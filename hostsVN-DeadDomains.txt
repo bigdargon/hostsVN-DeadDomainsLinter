@@ -140,10 +140,6 @@ i.imstks.com
 imstks.com
 t.imstks.com
 www.imstks.com
-appier.xyz
-aixq-ps-sdk.appier.xyz
-aixq-streamlit.appier.xyz
-cdn.appier.xyz
 native-vpaid.winadx.com
 rewarded.winadx.com
 service.winadx.com
@@ -176,9 +172,6 @@ xml.showcasethat.com
 cdnativepush.com
 static.cdnativepush.com
 www.cdnativepush.com
-asdpoi.com
-widgets.asdpoi.com
-www.asdpoi.com
 adservercheck.net
 bid.adservercheck.net
 www.adservercheck.net
@@ -241,17 +234,16 @@ pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
 ads.livetv626.me
 ads.livetv632.me
-ads.livetv637.me
 ads.livetv655.me
 ads.livetv658.me
 ads.livetv670.me
+ads.livetv673.me
 ads.livetv681.me
 ads.livetv683.me
 ads.livetv686.me
 ads.livetv691.me
 ads.livetv701.me
 ads.livetv703.me
-ads.livetv782.me
 aj2556.bid
 aj2557.bid
 aj2566.bid
@@ -321,6 +313,7 @@ analytics.moneycat.vn
 log.tapchimattran.vn
 report.mediahub.vn
 report2.mediahub.vn
+thongke.opencps.vn
 tracker.anime47.com
 b8zk2cl6bjs92j7ah8k2kzi92jf8ck9vj7v0z5bv2v3cj2azlp0c8z5vb7dt.me
 ch6p2aj2gh8zy5cm0px9ow7aj3tmzhtk6lzx2ch9xj7gx2jq1cj8v4jklz6b.me
@@ -562,6 +555,7 @@ fhyatbab.in
 fibqukktuv.in
 findingexchange.com
 fixavcha.in
+fnbauniukvi.com
 fnzocmpkp.com
 forflygonom.com
 forspearowor.com
@@ -619,6 +613,7 @@ hpzplstvlj.com
 hqhxfrcxxky.com
 hurarwjrirti.com
 hwoqshyx.com
+hwpnocpctu.com
 hwuhkabi.in
 hxgqqxopf.com
 hyoswaxrtfvq.com
@@ -658,11 +653,12 @@ jijswitreaqv.in
 jitqwooztonj.in
 jkykczdwuchq.com
 joopaish.com
-joudauhee.com
 jpcrtqakzrlqy.space
 jqvhnbxtwze.com
 jqyryzrbuqpfp.space
 jrmkpvntxat.com
+jssdk.gukimibapasifu.com
+jssdk.jucibenadyxyso.com
 jsudwyjduktw.com
 jufbcunisak.com
 jvntctypey.com
@@ -1058,6 +1054,7 @@ vtwvtmsvpav.com
 vwahacrubri.com
 vz.winkletimburse.cfd
 w.1igzn4xcl7fne6b.cfd
+w454n74qw.com
 walkingtutor.com
 waymarkgentiin.com
 wd.macherabemaim.shop
