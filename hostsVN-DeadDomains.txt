@@ -114,12 +114,6 @@ static.optimizesrv.com
 syndication.optimizesrv.com
 mobytrks.com
 go.mobytrks.com
-api.pvmax.net
-cdn.pvmax.net
-kuasa.pvmax.net
-monika.pvmax.net
-pvmax.net
-www.pvmax.net
 16x9.myfastcdn.com
 1x1.myfastcdn.com
 3x2.myfastcdn.com
@@ -237,7 +231,6 @@ ads.livetv632.me
 ads.livetv655.me
 ads.livetv658.me
 ads.livetv670.me
-ads.livetv673.me
 ads.livetv681.me
 ads.livetv683.me
 ads.livetv686.me
@@ -299,7 +292,6 @@ wataads.com
 service.adlinknetwork.vn
 syndication.adlinknetwork.vn
 ads.6svn.com
-ads.cungcau.vn
 ads.homedy.net
 adv.autosurf.vn
 adv.baovemoitruong.org.vn
@@ -653,6 +645,7 @@ jijswitreaqv.in
 jitqwooztonj.in
 jkykczdwuchq.com
 joopaish.com
+joudauhee.com
 jpcrtqakzrlqy.space
 jqvhnbxtwze.com
 jqyryzrbuqpfp.space
@@ -1108,7 +1101,6 @@ yiopse.com
 yldbt.com
 yo.hostalpitylus.shop
 yoc-performance.com
-yoshdeum.com
 yrhnw7h63.com
 yrocvgqilrmowj.com
 yvcchjdiqzpog.rocks
