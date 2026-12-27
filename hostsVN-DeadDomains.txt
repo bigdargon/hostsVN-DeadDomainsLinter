@@ -103,9 +103,6 @@ fadsimz.com
 fadskiz.com
 gadskis.com
 madsecz.com
-advinci.net
-count.advinci.net
-www.advinci.net
 a.optimizesrv.com
 ads.optimizesrv.com
 optimizesrv.com
@@ -132,7 +129,6 @@ your-notice.com
 ei.imstks.com
 i.imstks.com
 imstks.com
-t.imstks.com
 www.imstks.com
 native-vpaid.winadx.com
 rewarded.winadx.com
@@ -185,8 +181,6 @@ www.truepush.com
 b91vip.com
 image.b91vip.com
 www.b91vip.com
-int.akisinn.me
-tok.akisinn.me
 int.vlancaa.site
 tok.vlancaa.site
 int.vlancaa.fun
@@ -226,6 +220,9 @@ cryptox-ads.io
 mat.cryptox-ads.io
 pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
+statsperformdev.com
+dynamicads.statsperformdev.com
+smart-ads.statsperformdev.com
 ads.livetv626.me
 ads.livetv632.me
 ads.livetv655.me
@@ -343,6 +340,7 @@ admarket.network
 ads.cdn2-img.net
 ads.epltalk.com
 ads.fortunecity.com
+ads.nobid.com
 ads.rpgdot.com
 ads.starzd.com
 ads.themovienation.com
@@ -413,7 +411,6 @@ beachinfinitegag.com
 belia-glp.com
 benzeinlune.com
 bergculpae.life
-besmeargleor.com
 bfwzpynoz.com
 bhjkpnfsgejvo.com
 biggedchocard.com
@@ -448,7 +445,6 @@ cameesse.net
 can-get-so.me
 cb.snoozyhayride.com
 cben1.net
-cdn.adimo.co
 cdrvrs.com
 ceksevairs.com
 centalkochab.com
@@ -857,6 +853,7 @@ ptoushoa.com
 pttuzodqkbgv.com
 ptuzrywmega.com
 pu3.biz
+pub.trads.io
 pushazam.com
 pushlaram.com
 pushmeup.art
@@ -867,6 +864,7 @@ pwyamrbild.in
 pyicbcxvs.com
 pzaovfjaja.in
 pzpvweoxjm.com
+qa-ads.nobid.com
 qa.shboshbok.com
 qahntenkyf.com
 qakcceob.com
@@ -922,6 +920,7 @@ rsxekbcl.com
 ru.pintidmalmy.cyou
 rumadel.com
 rupmnmephml.com
+rusenov.com
 ruwjkygaxo.com
 rvjoiedxxq.com
 rwulzuaqsafn.com
@@ -960,7 +959,6 @@ sortable.com
 soumehoo.net
 southabsorbed.com
 specially4u.net
-splendidsugar.com
 sprayearthy.com
 spurioussteam.com
 spzzsykjwgplod.com
@@ -1070,6 +1068,7 @@ workervanewalk.com
 wr.amigojimbang.com
 wrothenitent.cyou
 wucdrynukof.in
+wvhba6470p.com
 www.admarket.network
 www.cpm-ad.com
 www.phoossax.net
@@ -1127,3 +1126,4 @@ bjdxhs.com
 fathomseo.com
 guihua-china.com
 pymx5.com
+tracker.toolpg.com
