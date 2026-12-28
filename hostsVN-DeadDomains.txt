@@ -217,17 +217,15 @@ cryptox-ads.io
 mat.cryptox-ads.io
 pub.cryptox-ads.io
 sdk-api.cryptox-ads.io
-statsperformdev.com
-dynamicads.statsperformdev.com
-smart-ads.statsperformdev.com
 ads.livetv626.me
 ads.livetv632.me
 ads.livetv655.me
-ads.livetv658.me
 ads.livetv670.me
+ads.livetv676.me
 ads.livetv681.me
 ads.livetv683.me
 ads.livetv686.me
+ads.livetv687.me
 ads.livetv691.me
 ads.livetv701.me
 aj2556.bid
@@ -241,6 +239,7 @@ aj2629.bid
 aj2634.bid
 aj3007.bid
 aj3017.bid
+aj101.xyz
 cdn77.ssindserving.com
 ssindserving.com
 ankdoier.com
@@ -260,6 +259,7 @@ wakeup247.klick.vn
 www.klick.vn
 matomo.hicity.vn
 mautic.chetaomaysaigon.vn
+mautic.haproinfo.vn
 mautic.hicity.vn
 adscare.myad.vn
 cdn.myad.vn
@@ -333,14 +333,16 @@ adclick.com
 adgardener.com
 adigi.icu
 admarket.network
+ads.adspro.name
 ads.cdn2-img.net
 ads.epltalk.com
 ads.fortunecity.com
-ads.nobid.com
+ads.kitidi.com
 ads.rpgdot.com
 ads.starzd.com
 ads.themovienation.com
 ads.vnd89.com
+ads.zorvec.name
 adsclick.cc
 adserver.barrapunto.com
 adsfac.us
@@ -364,10 +366,7 @@ ak.atclauncheran.com
 ak.offstaryutor.com
 alia-iso.com
 allaqxoh.com
-alwfuwanl.in
 am.diecasepachas.cyou
-am.teindpumpage.cfd
-amare.agency
 ampmhcbehnapwt.com
 ancotvpaxoz.com
 anlxwagwa.in
@@ -605,6 +604,7 @@ hyoswaxrtfvq.com
 ichachoakiglop.com
 identicalprofile.com
 ie.purauwede.qpon
+ietyofedinj89yewtburgh.com
 ieyipznx.art
 ih.charvetseedful.shop
 ihhqwaurke.com
@@ -860,7 +860,6 @@ pwyamrbild.in
 pyicbcxvs.com
 pzaovfjaja.in
 pzpvweoxjm.com
-qa-ads.nobid.com
 qa.shboshbok.com
 qahntenkyf.com
 qakcceob.com
@@ -1032,6 +1031,7 @@ viamariller.com
 viiadr.com
 vivvuvkra.com
 vkeadqoff.com
+vpn-explained.com
 vr.ringentkenlore.com
 vsgdodqfjpdws.space
 vsgpxqdqk.com
@@ -1122,5 +1122,6 @@ zyuwjxerthht.com
 bjdxhs.com
 fathomseo.com
 guihua-china.com
+ping.kitidi.com
 pymx5.com
 tracker.toolpg.com
