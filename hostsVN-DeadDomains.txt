@@ -45,7 +45,6 @@ torrentz.adclixx.net
 yahoo.adclixx.net
 yasni.adclixx.net
 zoover.adclixx.net
-beacon.statful.com
 all.dspmulti.com
 dspmulti.com
 aj1090.online
@@ -197,7 +196,6 @@ cdn.ggsfq.com
 ggsfq.com
 www.ggsfq.com
 adserve.work
-cdn.adserve.work
 www.adserve.work
 ad.samsungadhub.com
 samsungadhub.com
