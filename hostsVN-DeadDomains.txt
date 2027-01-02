@@ -45,6 +45,7 @@ torrentz.adclixx.net
 yahoo.adclixx.net
 yasni.adclixx.net
 zoover.adclixx.net
+static.cbsileads.com
 all.dspmulti.com
 dspmulti.com
 aj1090.online
@@ -183,6 +184,8 @@ www.truepush.com
 b91vip.com
 image.b91vip.com
 www.b91vip.com
+int.akisinn.me
+tok.akisinn.me
 ak.hetaruvg.com
 hetaruvg.com
 hetahien.com
@@ -191,11 +194,11 @@ ad-track.adiiix.com
 ads.adiiix.com
 media.evolv.ai
 participants.evolv.ai
-jg.wensixuetang.com
 cdn.ggsfq.com
 ggsfq.com
 www.ggsfq.com
 adserve.work
+cdn.adserve.work
 www.adserve.work
 ad.samsungadhub.com
 samsungadhub.com
@@ -226,6 +229,7 @@ smart-ads.statsperformdev.com
 ads.livetv626.me
 ads.livetv630.me
 ads.livetv632.me
+ads.livetv637.me
 ads.livetv670.me
 ads.livetv681.me
 ads.livetv686.me
@@ -274,6 +278,16 @@ gluco.native-ad.net
 native-ad.net
 tags.native-ad.net
 vena.native-ad.net
+adnetwork-adserver.aiactiv.io
+adnetwork-core-lb7.aiactiv.io
+adnetwork-core.aiactiv.io
+adnetwork-tracking-proxy.aiactiv.io
+aiactiv.io
+identify.aiactiv.io
+sdk-cdn.aiactiv.io
+static.aiactiv.io
+tag-cdn.aiactiv.io
+tags.aiactiv.io
 analytics.jeoway.com
 jeoway.com
 platform.jeoway.com
@@ -286,7 +300,6 @@ cdn.wataads.com
 wataads.com
 service.adlinknetwork.vn
 syndication.adlinknetwork.vn
-ads.homedy.net
 adv.autosurf.vn
 adv.baovemoitruong.org.vn
 adx.hoanggia.net.vn
@@ -320,6 +333,7 @@ ads.nobid.com
 ads.wedodemos.com
 ads.zorvec.name
 adsclick.cc
+affiliates.devilfishpartners.com
 atp.io
 b-1st.com
 banner.bw88.io
@@ -327,6 +341,7 @@ besthealthblog.pro
 bgtwknxqlpp.com
 boundlessbrake.com
 brtggxecmgxexa.com
+choupsee.com
 claroly75.com
 clickcompare.co.uk
 culmedpasses.cam
@@ -338,6 +353,7 @@ ducksintroduce.com
 elmnxeembokgd.space
 erezzydxykqwk.space
 fnbauniukvi.com
+forlumineoner.com
 hdlyfrxtnjpbc.site
 hqoobutlpmuai.com
 hwpnocpctu.com
@@ -358,6 +374,7 @@ malware-scan.com
 meaese.click
 murkymouse.online
 onmawmojth.com
+outoctillerytor.com
 popjoynorit.cfd
 prepositioncamouflage.com
 public.wedodemos.com
@@ -366,6 +383,7 @@ qayuwjcpfxusg.website
 qmyoclrszpanh.website
 rusenov.com
 ryxbowubroqka.online
+spitefulmotor.com
 squeegetirret.cyou
 strivesidewalk.com
 sueivypeg.com
@@ -386,3 +404,4 @@ zwnoeqzsuz.com
 zxgkuhqwwtcvc.website
 fathomseo.com
 ping.kitidi.com
+tracker.toolpg.com
